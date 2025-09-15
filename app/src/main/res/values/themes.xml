@@ -1,9 +1,60 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Base.Theme.Stajtakip" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <style name="Theme.Stajtakip" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="android:background">@color/colorBackground</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOutline">@color/colorOutline</item>
+        <item name="android:textColorPrimary">@color/textPrimary</item>
+
+
+        // Button Style
+        <item name="android:buttonStyle">@style/Widget.Stajtakip.Button</item>
+        <item name="buttonStyle">@style/Widget.Stajtakip.Button</item>
+        <item name="materialButtonStyle">@style/Widget.Stajtakip.Button</item>
+
+        // TextInputLayout Style
+        <item name="textInputStyle">@style/Stajtakip.TextInputLayout</item>
+
+        // TextInputEditText Style
+        <item name="editTextStyle">@style/Stajtakip.TextInputEditText</item>
+
+
+
     </style>
 
-    <style name="Theme.Stajtakip" parent="Base.Theme.Stajtakip" />
+    <style name="Widget.Theme.Stajtakip" parent="Base.Theme.Stajtakip" />
+
+    <!--Button-->
+    <style name="Widget.Stajtakip.Button" parent="Widget.Material3.Button">
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <!--Button-->
+    <style name="Stajtakip.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/text_input_stroke</item>
+        <item name="hintTextColor">@color/text400</item>
+        <item name="helperTextTextColor">@color/colorOutline</item>
+        <item name="errorTextColor">@color/colorError</item>
+        <item name="hintEnabled">false</item>
+    </style>
+
+    <style name="Stajtakip.TextInputEditText" parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="hintEnabled">false</item>
+        <item name="boxStrokeColor">@color/text_input_stroke</item>
+
+    </style>
+
 </resources>

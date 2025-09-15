@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">stajtakip</string>
+
+
+    <!--status strings-->
+    <string name="status_accepted">Kabul Edildi</string>
+    <string name="status_pending">Beklemede</string>
+    <string name="status_in_progress">Devam Ediyor</string>
+    <string name="status_approved">Onaylandı</string>
+    <string name="status_rejected">Reddedildi</string>
+
+    <string name="total_applications">Toplam Başvurular</string>
+
 </resources>

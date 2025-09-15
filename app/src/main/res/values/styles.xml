@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Status Text Styles -->
+    <!-- Approved -->
+    <style name="Text.Status.Approved">
+        <item name="android:background">@color/statusApprovedBg</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textColor">@color/statusApproved</item>
+        <item name="android:padding">4dp</item>
+        <item name="android:layout_margin">2dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+    <!-- Rejected -->
+    <style name="Text.Status.Rejected">
+        <item name="android:background">@color/statusRejectedBg</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textColor">@color/statusRejected</item>
+        <item name="android:padding">4dp</item>
+        <item name="android:layout_margin">2dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+    <!-- In Progress -->
+    <style name="Text.Status.InProgress">
+        <item name="android:background">@color/statusInProgressBg</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textColor">@color/statusInProgress</item>
+        <item name="android:padding">4dp</item>
+        <item name="android:layout_margin">2dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+    <!-- Pending -->
+    <style name="Text.Status.Pending">
+        <item name="android:background">@color/statusPendingBg</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textColor">@color/statusPending</item>
+        <item name="android:padding">4dp</item>
+        <item name="android:layout_margin">2dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+
+    <!-- Button Styles 2 -->
+    <style name="Button.Secondary" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/colorSurface</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+
+
+
+
+</resources>
