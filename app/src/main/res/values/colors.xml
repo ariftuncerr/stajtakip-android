@@ -8,7 +8,7 @@
     <color name="colorSurface">#FFFFFF</color>
     <color name="colorOnSurface">#1B1B1B</color>
     <color name="colorBackground">#F7F7F7</color>
-    <color name="windowBackground">#F7F7F7</color>
+    <color name="windowBackground">#FFFFFF</color>
 
     <!-- Status Colors -->
     <color name="statusTotal">#7E57C2</color>      <!-- Mor (Total Applications) -->
@@ -43,5 +43,7 @@
     <color name="text800">#4F4F4F</color>
     <color name="text900">#3D3D3D</color>
     <color name="text950">#1E1E1E</color>
+
+    <color name="addApplicationtColor">#262F47</color>
 
 </resources>
