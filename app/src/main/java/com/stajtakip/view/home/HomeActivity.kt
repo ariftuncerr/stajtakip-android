@@ -1,13 +1,8 @@
 package com.stajtakip.view.home
 
-import android.content.Context
-import android.graphics.drawable.Drawable
-import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.appcompat.content.res.AppCompatResources
-import androidx.core.content.ContextCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.fragment.app.Fragment
@@ -57,9 +52,9 @@ class HomeActivity : AppCompatActivity() {
         }
 
         //add application button navigation
-        binding.BtnAdd.setOnClickListener {
+        binding.btnAdd.setOnClickListener {
             binding.circleImageView.setImageResource(R.drawable.circle_active)
-            replaceFragment(AddAplicationFragment())
+            replaceFragment(AddApplicationFragment())
             binding.bottomNav.menu.findItem(R.id.action_home).isChecked = false
             binding.bottomNav.menu.findItem(R.id.action_tasks).isChecked = false
             binding.bottomNav.menu.findItem(R.id.action_my_applications).isChecked = false

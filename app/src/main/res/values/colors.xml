@@ -7,8 +7,10 @@
     <!-- Surface & Background -->
     <color name="colorSurface">#FFFFFF</color>
     <color name="colorOnSurface">#1B1B1B</color>
-    <color name="colorBackground">#F7F7F7</color>
+    <color name="colorBackground">#FFFFFF</color>
     <color name="windowBackground">#FFFFFF</color>
+    <color name="surface">#F7F7F7</color>
+
 
     <!-- Status Colors -->
     <color name="statusTotal">#7E57C2</color>      <!-- Mor (Total Applications) -->
@@ -18,16 +20,16 @@
     <color name="statusRejected">#EF5350</color>   <!-- Kırmızı (Rejected) -->
 
     <!-- Status Background Colors with Opacity -->
-    <color name="statusTotalBg">#667E57C2</color>      <!-- Mor (Total Applications) -->
-    <color name="statusPendingBg">#66FBC02D</color>    <!-- Sarı (Pending) -->
-    <color name="statusInProgressBg">#6642A5F5</color> <!-- Mavi (In Progress) -->
-    <color name="statusApprovedBg">#6666BB6A</color>   <!-- Yeşil (Approved) -->
-    <color name="statusRejectedBg">#66EF5350</color>   <!-- Kırmızı (Rejected) -->
+    <color name="statusTotalBg">#807E57C2</color>      <!-- Mor (Total Applications) -->
+    <color name="statusPendingBg">#80FBC02D</color>    <!-- Sarı (Pending) -->
+    <color name="statusInProgressBg">#8042A5F5</color> <!-- Mavi (In Progress) -->
+    <color name="statusApprovedBg">#8066BB6A</color>   <!-- Yeşil (Approved) -->
+    <color name="statusRejectedBg">#80EF5350</color>   <!-- Kırmızı (Rejected) -->
 
     <!-- Outline ve divider -->
     <color name="colorOutline">#D1D1D1</color>
 
-    <!-- Errer Color -->
+    <!-- Error Color -->
     <color name="colorError">#B3261E</color>
 
 

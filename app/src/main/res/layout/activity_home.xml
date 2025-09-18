@@ -71,7 +71,7 @@
         app:srcCompat="@drawable/circle" />
 
     <ImageButton
-        android:id="@+id/BtnAdd"
+        android:id="@+id/btnAdd"
         android:layout_width="48dp"
         android:layout_height="48dp"
         android:background="@android:color/transparent"

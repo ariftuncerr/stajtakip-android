@@ -8,8 +8,6 @@ import android.view.ViewGroup
 import com.stajtakip.R
 
 class LoginFragment : Fragment() {
-
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
     }

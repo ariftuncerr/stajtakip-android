@@ -9,6 +9,7 @@
     <!-- TODO: Update blank fragment layout -->
 
     <androidx.constraintlayout.widget.ConstraintLayout
+        style="@style/Stajtakip.TextInputLayout"
         android:layout_width="match_parent"
         android:layout_height="match_parent">
 
@@ -60,6 +61,7 @@
 
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/emailLayout"
+            style="@style/Stajtakip.TextInputLayout"
             android:layout_width="0dp"
             android:layout_height="56dp"
             android:layout_marginStart="16dp"
@@ -73,6 +75,7 @@
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/emailEditText"
+                style="@style/Stajtakip.TextInputEditText"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="ornek@gmail.com" />
@@ -102,9 +105,9 @@
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/passwordEditText"
+                style="@style/Stajtakip.TextInputEditText"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="**********"
                 android:inputType="textPassword" />
         </com.google.android.material.textfield.TextInputLayout>
 

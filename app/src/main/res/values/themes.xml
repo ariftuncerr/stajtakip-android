@@ -18,13 +18,6 @@
         <item name="buttonStyle">@style/Widget.Stajtakip.Button</item>
         <item name="materialButtonStyle">@style/Widget.Stajtakip.Button</item>
 
-        // TextInputLayout Style
-        <item name="textInputStyle">@style/Stajtakip.TextInputLayout</item>
-
-        // TextInputEditText Style
-        <item name="editTextStyle">@style/Stajtakip.TextInputEditText</item>
-
-
 
     </style>
 
@@ -38,25 +31,5 @@
         <item name="cornerRadius">12dp</item>
     </style>
 
-    <!--TextInput-->
-    <style name="Stajtakip.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
-        <item name="boxCornerRadiusTopStart">12dp</item>
-        <item name="boxCornerRadiusTopEnd">12dp</item>
-        <item name="boxCornerRadiusBottomStart">12dp</item>
-        <item name="boxCornerRadiusBottomEnd">12dp</item>
-        <item name="boxStrokeColor">@color/text_input_stroke</item>
-        <item name="hintTextColor">@color/text400</item>
-        <item name="helperTextTextColor">@color/colorOutline</item>
-        <item name="errorTextColor">@color/colorError</item>
-        <item name="hintEnabled">false</item>
-    </style>
-
-    <style name="Stajtakip.TextInputEditText" parent="Widget.Material3.TextInputEditText.OutlinedBox">
-        <item name="android:textColor">@color/textPrimary</item>
-        <item name="hintEnabled">false</item>
-        <item name="boxStrokeColor">@color/text_input_stroke</item>
-        <item name="boxBackgroundColor">#FFFFFF</item>
-
-    </style>
 
 </resources>
