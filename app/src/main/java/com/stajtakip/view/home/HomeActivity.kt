@@ -8,6 +8,9 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.fragment.app.Fragment
 import com.stajtakip.R
 import com.stajtakip.databinding.ActivityHomeBinding
+import com.stajtakip.view.home.addApplication.AddApplicationFragment
+import com.stajtakip.view.home.home.HomeFragment
+
 class HomeActivity : AppCompatActivity() {
     private lateinit var binding: ActivityHomeBinding
     override fun onCreate(savedInstanceState: Bundle?) {

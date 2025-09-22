@@ -1,11 +1,10 @@
-package com.stajtakip.view.home
+package com.stajtakip.view.home.addApplication
 
 import android.os.Bundle
-import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import com.stajtakip.R
+import androidx.fragment.app.Fragment
 import com.stajtakip.databinding.FragmentAddApplicationBinding
 
 class AddApplicationFragment : Fragment() {

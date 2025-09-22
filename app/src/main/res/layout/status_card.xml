@@ -1,78 +1,81 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="180dp"
-    android:layout_height="220dp"
+    android:id="@+id/statusCard"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
     android:layout_margin="8dp"
-    android:backgroundTint="@color/statusTotalBg"
-    app:cardCornerRadius="16dp"
-    app:cardElevation="2dp"
-    app:strokeColor="@color/colorOutline"
-    app:strokeWidth="2dp">
+    app:cardCornerRadius="16dp">
 
     <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/statusCardLayout"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:background="@android:color/transparent">
 
         <com.google.android.material.progressindicator.CircularProgressIndicator
-            android:id="@+id/circle"
+            android:id="@+id/statusProgressCircle"
             android:layout_width="120dp"
             android:layout_height="120dp"
+            android:layout_marginStart="16dp"
             android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
             android:background="@android:color/transparent"
-            app:indicatorAnimationBehavior="linear"
-            app:indicatorColor="@color/statusTotal"
-            app:indicatorSize="110dp"
+            android:indeterminate="false"
+            android:scrollbarAlwaysDrawHorizontalTrack="false"
+            app:hideAnimationBehavior="inward"
+            app:indeterminateAnimationTypeCircular="retreat"
+            app:indicatorSize="80dp"
+            app:indicatorTrackGapSize="4dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
-            app:max="100"
-            app:progress="0"
-            app:trackColor="@color/text500"
-            app:trackThickness="8dp" />
+            app:trackColor="@color/text300" />
 
         <ImageView
-            android:id="@+id/cardIcon"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
+            android:id="@+id/statusCardIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
             android:background="@android:color/transparent"
-            app:layout_constraintBottom_toTopOf="@+id/textView2"
-            app:layout_constraintEnd_toEndOf="@+id/circle"
-            app:layout_constraintStart_toStartOf="@+id/circle"
-            app:layout_constraintTop_toBottomOf="@+id/circle"
+            app:layout_constraintBottom_toTopOf="@+id/tvStatusCount"
+            app:layout_constraintEnd_toEndOf="@+id/statusProgressCircle"
+            app:layout_constraintStart_toStartOf="@+id/statusProgressCircle"
+            app:layout_constraintTop_toBottomOf="@+id/statusProgressCircle"
             app:layout_constraintVertical_bias="0.5"
             app:srcCompat="@drawable/application_24" />
 
         <TextView
-            android:id="@+id/textView2"
+            android:id="@+id/tvStatusCount"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:background="@android:color/transparent"
             android:text="20"
-            android:textSize="18sp"
-            app:layout_constraintBottom_toTopOf="@+id/circle"
-            app:layout_constraintEnd_toEndOf="@+id/cardIcon"
-            app:layout_constraintStart_toStartOf="@+id/cardIcon"
-            app:layout_constraintTop_toBottomOf="@+id/cardIcon"
+            android:textSize="16sp"
+            app:layout_constraintBottom_toTopOf="@+id/statusProgressCircle"
+            app:layout_constraintEnd_toEndOf="@+id/statusCardIcon"
+            app:layout_constraintStart_toStartOf="@+id/statusCardIcon"
+            app:layout_constraintTop_toBottomOf="@+id/statusCardIcon"
             app:layout_constraintVertical_bias="0.5" />
 
         <TextView
+            android:id="@+id/tvStatusDesc"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="8dp"
-            android:layout_marginTop="16dp"
+            android:layout_marginTop="4dp"
             android:layout_marginEnd="8dp"
+            android:layout_marginBottom="16dp"
             android:background="@android:color/transparent"
             android:gravity="center"
-            android:text="Toplam %100.00'üne Başvuruldu"
+            android:text="Toplam Başvuru"
             android:textAlignment="center"
             android:textColor="@color/text900"
             android:textSize="12sp"
-            app:layout_constraintEnd_toEndOf="@+id/circle"
-            app:layout_constraintStart_toStartOf="@+id/circle"
-            app:layout_constraintTop_toBottomOf="@+id/circle" />
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/statusProgressCircle" />
     </androidx.constraintlayout.widget.ConstraintLayout>
 
-</com.google.android.material.card.MaterialCardView>
+</androidx.cardview.widget.CardView>

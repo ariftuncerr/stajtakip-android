@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Primary Colors -->
-    <color name="colorPrimary">#283593</color>
+    <color name="colorPrimary">#262F47</color>
     <color name="colorOnPrimary">#FFFFFF</color>
 
     <!-- Surface & Background -->
@@ -15,14 +15,14 @@
     <!-- Status Colors -->
     <color name="statusTotal">#7E57C2</color>      <!-- Mor (Total Applications) -->
     <color name="statusPending">#FBC02D</color>    <!-- Sarı (Pending) -->
-    <color name="statusInProgress">#42A5F5</color> <!-- Mavi (In Progress) -->
+    <color name="statusInProgress">#0277BD</color> <!-- Mavi (In Progress) -->
     <color name="statusApproved">#66BB6A</color>   <!-- Yeşil (Approved) -->
     <color name="statusRejected">#EF5350</color>   <!-- Kırmızı (Rejected) -->
 
     <!-- Status Background Colors with Opacity -->
     <color name="statusTotalBg">#807E57C2</color>      <!-- Mor (Total Applications) -->
     <color name="statusPendingBg">#80FBC02D</color>    <!-- Sarı (Pending) -->
-    <color name="statusInProgressBg">#8042A5F5</color> <!-- Mavi (In Progress) -->
+    <color name="statusInProgressBg">#1565C0</color> <!-- Mavi (In Progress) -->
     <color name="statusApprovedBg">#8066BB6A</color>   <!-- Yeşil (Approved) -->
     <color name="statusRejectedBg">#80EF5350</color>   <!-- Kırmızı (Rejected) -->
 
