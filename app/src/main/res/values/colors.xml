@@ -22,7 +22,7 @@
     <!-- Status Background Colors with Opacity -->
     <color name="statusTotalBg">#807E57C2</color>      <!-- Mor (Total Applications) -->
     <color name="statusPendingBg">#80FBC02D</color>    <!-- Sarı (Pending) -->
-    <color name="statusInProgressBg">#1565C0</color> <!-- Mavi (In Progress) -->
+    <color name="statusInProgressBg">#B31565C0</color> <!-- Mavi (In Progress) -->
     <color name="statusApprovedBg">#8066BB6A</color>   <!-- Yeşil (Approved) -->
     <color name="statusRejectedBg">#80EF5350</color>   <!-- Kırmızı (Rejected) -->
 

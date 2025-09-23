@@ -69,9 +69,10 @@
 
                 <ImageView
                     android:id="@+id/ImageTime"
-                    android:layout_width="18dp"
-                    android:layout_height="18dp"
-                    android:layout_margin="4dp"
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:layout_marginVertical="4dp"
+                    android:layout_marginStart="2dp"
                     android:layout_weight="1"
                     android:background="@android:color/transparent"
                     app:srcCompat="@drawable/time_14" />
@@ -80,12 +81,15 @@
                     android:id="@+id/tvRemainingTime"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_margin="4dp"
+                    android:layout_marginVertical="2dp"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginEnd="2dp"
                     android:layout_weight="1"
                     android:background="@android:color/transparent"
+                    android:backgroundTint="#BA5858"
                     android:text="Son 10 gün"
                     android:textColor="@color/text500"
-                    android:textSize="14sp" />
+                    android:textSize="12sp" />
             </LinearLayout>
         </androidx.constraintlayout.widget.ConstraintLayout>
 
@@ -131,6 +135,26 @@
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent">
 
+                <TextView
+                    android:id="@+id/tvCurrentStatue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_round"
+                    android:backgroundTint="@color/statusInProgressBg"
+                    android:paddingStart="4dp"
+                    android:paddingTop="2dp"
+                    android:paddingEnd="4dp"
+                    android:paddingBottom="2dp"
+                    android:text="Devam Ediyor"
+                    android:textColor="@color/statusInProgress"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="@+id/tvCurrentStage"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/tvCurrentStage"
+                    app:layout_constraintVertical_bias="0.0" />
+
                 <com.google.android.material.progressindicator.LinearProgressIndicator
                     android:id="@+id/progressStage"
                     android:layout_width="0dp"
@@ -139,27 +163,27 @@
                     android:layout_marginTop="4dp"
                     android:layout_marginEnd="8dp"
                     android:layout_marginBottom="8dp"
-                    app:indeterminateAnimationType="disjoint"
                     app:indicatorColor="@color/statusInProgress"
+                    app:indicatorTrackGapSize="0dp"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toBottomOf="@+id/tvCurrentStage"
-                    app:trackColor="@color/text200"
-                    app:trackInnerCornerRadius="2dp"
-                    app:trackThickness="4dp" />
+                    app:trackColor="@color/text200" />
 
                 <TextView
                     android:id="@+id/tvCurrentStage"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="8dp"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="4dp"
                     android:fontFamily="sans-serif-medium"
                     android:text="Aşama: Teknik Mülakat"
                     android:textColor="@color/statusInProgressBg"
                     android:textSize="14sp"
-                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintBottom_toTopOf="@+id/progressStage"
+                    app:layout_constraintStart_toEndOf="@+id/tvCurrentStatue"
                     app:layout_constraintTop_toTopOf="parent" />
 
                 <TextView

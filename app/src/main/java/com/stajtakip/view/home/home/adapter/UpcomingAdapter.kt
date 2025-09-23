@@ -60,6 +60,28 @@ class UpcomingAdapter (val context: Context, val upcomingList: List<UpcomingCard
         holder.progressStage.max = upComingCard.totalStage.toInt()
         holder.progressStage.setProgressCompat(upComingCard.currentStage.toInt(),true)
 
+        if(upComingCard.currentStage == 1 ) {
+            holder.currentStageNumber.setTextColor(context.getColor(R.color.statusPendingBg))
+            holder.currentStage.setTextColor(context.getColor(R.color.statusPendingBg))
+            holder.progressStage.setIndicatorColor(context.getColor(R.color.statusPendingBg))
+        }
+        else if (upComingCard.currentStage == upComingCard.totalStage){
+            holder.currentStageNumber.setTextColor(context.getColor(R.color.statusApprovedBg))
+            holder.currentStage.setTextColor(context.getColor(R.color.statusApprovedBg))
+            holder.progressStage.setIndicatorColor(context.getColor(R.color.statusApprovedBg))
+
+
+        }
+        else {
+            holder.currentStageNumber.setTextColor(context.getColor(R.color.statusInProgressBg))
+            holder.currentStage.setTextColor(context.getColor(R.color.statusInProgressBg))
+            holder.progressStage.setIndicatorColor(context.getColor(R.color.statusInProgressBg))
+
+
+        }
+
+
+
         val remainingTime = System.currentTimeMillis()
         holder.remainingTime.text = "Son: ${remainingTime(endDate = upComingCard.endDate)}"
 

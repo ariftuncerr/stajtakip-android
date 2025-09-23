@@ -17,7 +17,9 @@
         android:theme="?attr/actionBarTheme"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="Staj Takip"
+        app:titleCentered="true" />
 
     <androidx.fragment.app.FragmentContainerView
         android:id="@+id/navHost"
@@ -25,7 +27,7 @@
         android:layout_width="0dp"
         android:layout_height="0dp"
         app:defaultNavHost="true"
-        app:layout_constraintBottom_toTopOf="@+id/constraintLayout"
+        app:layout_constraintBottom_toTopOf="@+id/bottomLeftDivider"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/materialToolbar"
@@ -48,12 +50,13 @@
             app:backgroundTint="@android:color/transparent"
             app:itemActiveIndicatorStyle="@style/BottomNav.ActiveIndicator.Transparent"
             app:itemBackground="@color/colorBackground"
-            app:itemIconSize="32dp"
+            app:itemIconSize="24dp"
             app:itemIconTint="@color/bottom_nav_item_tint"
             app:itemRippleColor="@android:color/transparent"
             app:itemTextColor="@color/bottom_nav_item_tint"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
             app:layout_constraintStart_toStartOf="parent"
             app:menu="@menu/bottom_menu" />
 
@@ -63,11 +66,12 @@
         android:id="@+id/circleImageView"
         android:layout_width="60dp"
         android:layout_height="60dp"
-        android:layout_marginBottom="56dp"
+        android:layout_marginBottom="100dp"
         android:background="@drawable/circle_active"
-        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintBottom_toBottomOf="@+id/constraintLayout"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/constraintLayout"
         app:srcCompat="@drawable/circle" />
 
     <ImageButton

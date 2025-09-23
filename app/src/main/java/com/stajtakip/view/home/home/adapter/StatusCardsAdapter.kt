@@ -37,7 +37,9 @@ class StatusCardsAdapter (private val context: Context, private val statusList: 
         position: Int
     ) {
         val statusCard = statusList[position]
+        holder.statusProgress.isIndeterminate = true
         setCardsUi(statusCard,holder)
+
 
 
     }
@@ -55,7 +57,6 @@ class StatusCardsAdapter (private val context: Context, private val statusList: 
 
         holder.statusProgress.setIndicatorColor(indicatorColor)
         holder.statusProgress.max = statusCard.count.toInt()
-        holder.statusProgress.isIndeterminate = false
         holder.statusProgress.setProgressCompat(statusCard.progress.toInt(),true)
     }
 

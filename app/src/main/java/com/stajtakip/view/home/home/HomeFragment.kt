@@ -62,10 +62,10 @@ class HomeFragment : Fragment() {
         
         val upComingList = listOf<UpcomingCard>(
             UpcomingCard("ABC Teknoloji","Yazılım Stajı",d1,d2,4,2,"Mülakat Süreci"),
-            UpcomingCard("XYZ Bilişim","Donanım Stajı",d3,d3,3,1,"Ön Değerlendirme"),
+            UpcomingCard("XYZ Bilişim","Donanım Stajı",d3,d3,3,3,"Ön Değerlendirme"),
             UpcomingCard("DEF Yazılım","Mobil Stajı",d1,d2,5,3,"Teknik Mülakat"),
             UpcomingCard("GHI İnternet","Web Stajı",d3,d4,4,2,"Mülakat Süreci"),
-            UpcomingCard("JKL Teknoloji","Yazılım Stajı",d1,d2,4,2,"Mülakat Süreci"),
+            UpcomingCard("JKL Teknoloji","Yazılım Stajı",d1,d2,4,1,"Mülakat Süreci"),
         )
 
         val upcomingAdapter = UpcomingAdapter(requireContext(),upComingList)
