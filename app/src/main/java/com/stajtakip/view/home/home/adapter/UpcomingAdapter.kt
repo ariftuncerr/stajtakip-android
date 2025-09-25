@@ -1,12 +1,14 @@
 package com.stajtakip.view.home.home.adapter
 
 import android.content.Context
+import android.content.res.ColorStateList
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.cardview.widget.CardView
 import androidx.collection.longFloatMapOf
+import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.progressindicator.LinearProgressIndicator
 import com.stajtakip.R
@@ -49,6 +51,8 @@ class UpcomingAdapter (val context: Context, val upcomingList: List<UpcomingCard
         val currentStage = itemView.findViewById<TextView>(R.id.tvCurrentStage) // currentStageName
         val currentStageNumber = itemView.findViewById<TextView>(R.id.tvCurrentStageNumber) // currentStage / totalStage
         val progressStage = itemView.findViewById<LinearProgressIndicator>(R.id.progressStage) // currentStage / totalStage progress
+
+        val currentStatue = itemView.findViewById<TextView>(R.id.tvCurrentStatue) // currentStageName + textcolor + bgcolor
     }
 
 
@@ -80,7 +84,15 @@ class UpcomingAdapter (val context: Context, val upcomingList: List<UpcomingCard
 
         }
 
-
+        // set current statue
+        val(statueText, statueBgColor, statueTextColor) = when(upComingCard.currentStage){
+            1 -> Triple("Beklemede", context.getColor(R.color.statusPendingBg), context.getColor(R.color.statusPending))
+            upComingCard.totalStage -> Triple("Sonuç", context.getColor(R.color.statusApproved), context.getColor(R.color.statusApproved))
+            else -> Triple("Devam Ediyor", context.getColor(R.color.statusInProgressBg), context.getColor(R.color.statusInProgress))
+        }
+        holder.currentStatue.text = statueText
+        holder.currentStatue.backgroundTintList = ColorStateList.valueOf(statueBgColor)
+        holder.currentStatue.setTextColor(statueTextColor)
 
         val remainingTime = System.currentTimeMillis()
         holder.remainingTime.text = "Son: ${remainingTime(endDate = upComingCard.endDate)}"

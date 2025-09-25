@@ -58,6 +58,7 @@ class StatusCardsAdapter (private val context: Context, private val statusList: 
         holder.statusProgress.setIndicatorColor(indicatorColor)
         holder.statusProgress.max = statusCard.count.toInt()
         holder.statusProgress.setProgressCompat(statusCard.progress.toInt(),true)
+
     }
 
 }

@@ -64,6 +64,7 @@
     <item name="helperTextTextColor">@color/colorOutline</item>
     <item name="errorTextColor">@color/colorError</item>
     <item name="hintEnabled">false</item>
+      <item name="strokeColor">@color/text_input_stroke</item>
   </style>
 
   <style name="Stajtakip.TextInputEditText" parent="Widget.Material3.TextInputEditText.OutlinedBox">

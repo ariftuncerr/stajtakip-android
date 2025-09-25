@@ -3,12 +3,11 @@ package com.stajtakip.view.home
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import androidx.fragment.app.Fragment
 import com.stajtakip.R
 import com.stajtakip.databinding.ActivityHomeBinding
 import com.stajtakip.view.home.addApplication.AddApplicationFragment
+import com.stajtakip.view.home.applications.ApplicationsFragment
 import com.stajtakip.view.home.home.HomeFragment
 
 class HomeActivity : AppCompatActivity() {
@@ -39,7 +38,7 @@ class HomeActivity : AppCompatActivity() {
                     binding.bottomNav.menu.findItem(R.id.action_settings).isChecked = true
                 }
                 R.id.action_my_applications -> {
-                    replaceFragment(MyApplicationsFragment())
+                    replaceFragment(ApplicationsFragment())
                     binding.bottomNav.menu.findItem(R.id.action_my_applications).isChecked = true
                 }
                 else -> {

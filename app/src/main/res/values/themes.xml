@@ -6,8 +6,6 @@
         <item name="colorOnPrimary">@color/colorOnPrimary</item>
         <item name="colorSurface">@color/colorSurface</item>
         <item name="colorOnSurface">@color/colorOnSurface</item>
-        <item name="android:background">@color/colorBackground</item>
-        <item name="android:windowBackground">@color/windowBackground</item>
         <item name="colorError">@color/colorError</item>
         <item name="colorOutline">@color/colorOutline</item>
         <item name="android:textColorPrimary">@color/textPrimary</item>

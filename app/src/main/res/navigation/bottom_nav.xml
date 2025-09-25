@@ -12,9 +12,9 @@
         tools:layout="@layout/fragment_home" />
     <fragment
         android:id="@+id/myApplicationsFragment"
-        android:name="com.stajtakip.view.home.MyApplicationsFragment"
+        android:name="com.stajtakip.view.home.applications.ApplicationsFragment"
         android:label="fragment_my_applications"
-        tools:layout="@layout/fragment_my_applications" />
+        tools:layout="@layout/fragment_applications" />
     <fragment
         android:id="@+id/tasksFragment"
         android:name="com.stajtakip.view.home.TasksFragment"
