@@ -55,7 +55,7 @@ class HomeFragment : Fragment() {
 
 
         val d1 = Date(12, Month.JANUARY,2025)
-        val d2 =Date(14, Month.FEBRUARY,2023)
+        val d2 = Date(14, Month.FEBRUARY,2023)
         val d3 = Date(13, Month.APRIL,2025)
         val d4 = Date(25, Month.APRIL,2025)
 
